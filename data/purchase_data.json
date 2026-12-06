@@ -1,0 +1,10 @@
+{
+  "purchases": [
+    {"username": "rahulshettyacademy", "password": "Learning@830$3mK2", "productName": "Blackberry"},
+    {"username": "rahulshettyacademy", "password": "Learning@830$3mK2", "productName": "Samsung Note 8"}
+  ],
+  "invalid_logins": [
+    {"username": "rahulshettyaca", "password": "Learning@830$3mK2"},
+    {"username": "rahulshettyacademy", "password": "wrong_password"}
+  ]
+}
